@@ -1,0 +1,11 @@
+bitsandbytes==0.46.0
+gradio
+pandas
+numpy
+datasets
+torch
+transformers
+openai
+huggingface_hub
+requests
+anthropic
